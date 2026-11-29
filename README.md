@@ -5,6 +5,9 @@ developed for ELEN-447 Microcontrollers at Universidad Ana G. Méndez, Gurabo.
 
 **Authors:** Yean G. Bobet Torres and Jovan Medina Canals
 
+**Documentation:** 
+https://yeanbobet.github.io/HandChord_ELEN-442/html/
+
 ## Project overview
 
 The project combines touch sensing, sound synthesis, motion sensing and
