@@ -1,0 +1,20 @@
+<map id="setLine" name="setLine">
+<area shape="rect" id="Node000001" title="Copies text into a pending line and pads it with spaces." alt="" coords="328,104,391,131"/>
+<area shape="poly" id="edge12_Node000001_Node000001" title=" " alt="" coords="382,88,375,85,360,83,345,85,338,89,336,95,340,105,335,103,330,95,333,86,343,80,360,77,377,80,387,89"/>
+<area shape="rect" id="Node000002" href="$display_8cpp.html#ae73f09805ae55b98c4638ce589f96e6d" title="Initializes the OLED at 400 kHz and shows the splash and header." alt="" coords="178,29,258,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="323,95,279,70,255,59,255,54,281,66,328,95"/>
+<area shape="rect" id="Node000004" href="$display_8cpp.html#a7871d77ed197fba2c1b5846f04d660b2" title="Prepares the notes text for displayUpdate()." alt="" coords="159,104,276,131"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="310,118,277,120,277,115,315,117"/>
+<area shape="rect" id="Node000006" href="$display_8cpp.html#ade09c991ed8ff3eaf9d738ecc0abc716" title="Prepares the octave text for displayUpdate()." alt="" coords="156,179,280,205"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="322,138,246,181,244,176,317,139"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="240,14,233,10,218,8,203,10,196,14,194,20,198,29,193,28,189,21,192,11,202,5,218,3,235,5,246,14"/>
+<area shape="rect" id="Node000003" href="$_hand_chord_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Initializes the display, touch sensor, tilt sensor and audio." alt="" coords="30,29,83,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="160,45,85,45,83,40,164,41"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="83,15,74,10,56,8,40,10,31,15,29,20,33,28,28,29,24,21,27,11,38,5,57,3,76,5,88,13"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="240,89,233,85,218,83,203,85,196,89,194,95,198,104,193,103,189,95,192,86,202,80,218,77,235,80,246,89"/>
+<area shape="rect" id="Node000005" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,141,108,168"/>
+<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="142,136,109,145,107,140,146,133"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="82,127,74,122,56,120,40,122,31,127,29,132,34,140,28,141,24,133,27,123,38,117,57,115,76,117,88,126"/>
+<area shape="poly" id="edge11_Node000006_Node000005" title=" " alt="" coords="140,175,108,169,108,164,145,174"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="240,163,233,160,218,157,203,159,196,164,194,170,198,179,193,177,189,170,192,160,202,154,218,152,235,155,246,164"/>
+</map>

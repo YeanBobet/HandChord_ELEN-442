@@ -1,0 +1,7 @@
+<map id="displaySetOctave" name="displaySetOctave">
+<area shape="rect" id="Node000001" title="Prepares the octave text for displayUpdate()." alt="" coords="5,29,130,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="42,29,38,21,41,11,51,5,68,3,85,5,95,14,90,14,83,10,67,8,53,10,45,14,44,20,48,29"/>
+<area shape="rect" id="Node000002" href="$display_8cpp.html#a41875ca7c9e183fd686e6f10b3795dc3" title="Copies text into a pending line and pads it with spaces." alt="" coords="178,29,241,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="130,40,165,42,159,43,130,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="184,28,180,21,183,11,193,5,209,3,227,5,237,15,232,14,225,10,209,8,195,10,187,14,185,20,189,30"/>
+</map>

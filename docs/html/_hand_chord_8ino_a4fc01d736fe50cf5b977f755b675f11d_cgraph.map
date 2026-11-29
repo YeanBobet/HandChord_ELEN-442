@@ -1,0 +1,28 @@
+<map id="setup" name="setup">
+<area shape="rect" id="Node000001" title="Initializes the display, touch sensor, tilt sensor and audio." alt="" coords="5,179,59,205"/>
+<area shape="poly" id="edge15_Node000001_Node000001" title=" " alt="" coords="10,179,7,170,9,161,18,154,32,152,47,155,56,162,51,164,45,160,32,157,20,159,14,164,12,170,16,178"/>
+<area shape="rect" id="Node000002" href="$demo_8cpp.html#afcd490f7140085e4b0500ba63160ade4" title="Configures the button pin, the tempo and the envelope." alt="" coords="116,29,188,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="36,177,62,125,81,94,105,66,111,63,108,67,109,70,85,97,66,128,41,179"/>
+<area shape="rect" id="Node000004" href="$display_8cpp.html#ac5954d67a1be8279aab206433c6cf015" title="Writes an error message immediately on the bottom row." alt="" coords="107,104,197,131"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="51,176,105,140,114,137,111,141,108,145,55,180"/>
+<area shape="rect" id="Node000005" href="$display_8cpp.html#ae73f09805ae55b98c4638ce589f96e6d" title="Initializes the OLED at 400 kHz and shows the splash and header." alt="" coords="112,179,192,205"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="58,190,98,190,94,194,60,194"/>
+<area shape="rect" id="Node000008" href="$motion_8cpp.html#aaf9c015e14f3371ec6019aefc59bf9cc" title="Starts the MPU&#45;6050 with Adafruit_MPU6050: ±2 g, 10 Hz low&#45;pass filter." alt="" coords="113,253,191,280"/>
+<area shape="poly" id="edge13_Node000001_Node000008" title=" " alt="" coords="55,203,118,243,114,246,55,208"/>
+<area shape="rect" id="Node000009" href="$touch_8cpp.html#a45182d33d77f729ce50d9a84a672e9d0" title="Initializes the MPR121 and sets I2C to 400 kHz." alt="" coords="116,328,188,355"/>
+<area shape="poly" id="edge16_Node000001_Node000009" title=" " alt="" coords="44,204,109,290,130,316,125,316,105,294,42,208"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="130,29,127,20,129,11,138,5,152,3,167,5,176,13,170,15,165,10,152,8,140,10,134,14,132,20,135,29"/>
+<area shape="rect" id="Node000003" href="$demo_8cpp.html#aa13b5bce51018812dd49a670588dac07" title="Ends every track; the notes that are sounding fade with the release time." alt="" coords="252,29,328,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="187,40,239,41,234,44,189,45"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="266,29,262,21,265,11,274,5,290,3,307,5,317,14,312,14,305,10,290,8,276,10,269,14,267,20,271,29"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="130,103,127,95,129,86,138,80,152,77,167,80,176,88,170,89,165,85,152,83,140,85,134,89,132,95,135,104"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="130,178,127,170,129,161,138,154,152,152,167,155,176,163,170,164,165,160,152,157,140,159,134,164,132,170,135,178"/>
+<area shape="rect" id="Node000006" href="$display_8cpp.html#ac956dc7266c0191cca39695c2317ab80" title="Draws a bitmap stored in SSD1306 page order." alt="" coords="245,141,335,168"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="191,179,232,170,228,172,194,184"/>
+<area shape="rect" id="Node000007" href="$display_8cpp.html#a41875ca7c9e183fd686e6f10b3795dc3" title="Copies text into a pending line and pads it with spaces." alt="" coords="258,216,322,243"/>
+<area shape="poly" id="edge11_Node000005_Node000007" title=" " alt="" coords="192,200,246,216,241,218,193,205"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="266,140,262,133,265,123,274,117,290,115,307,117,317,126,312,126,305,122,290,120,276,122,269,126,267,132,271,141"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="266,215,262,207,265,198,274,192,290,189,307,192,317,201,312,201,305,197,290,195,276,197,269,201,267,207,271,216"/>
+<area shape="poly" id="edge14_Node000008_Node000008" title=" " alt="" coords="130,252,127,244,129,235,138,229,152,227,167,229,176,238,170,238,165,234,152,232,140,234,134,238,132,244,135,253"/>
+<area shape="poly" id="edge17_Node000009_Node000009" title=" " alt="" coords="130,326,127,319,129,310,138,304,152,301,167,304,176,313,170,312,165,309,152,307,140,309,134,313,132,319,135,329"/>
+</map>

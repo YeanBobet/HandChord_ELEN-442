@@ -1,0 +1,13 @@
+<map id="demoUpdate" name="demoUpdate">
+<area shape="rect" id="Node000001" title="Reads the button and advances the song by one control tick." alt="" coords="5,104,101,131"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="29,104,25,95,28,86,38,80,53,77,70,80,79,88,74,89,67,85,53,83,39,85,32,89,31,95,34,103"/>
+<area shape="rect" id="Node000002" href="$demo_8cpp.html#a865da57eeb496aaed12ce24b6c32bbf2" title="Converts a MIDI note number into a frequency (equal temperament, La4 = 440 Hz)." alt="" coords="152,29,223,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="77,101,150,62,147,66,80,106"/>
+<area shape="rect" id="Node000003" href="$demo_8cpp.html#abc217307ab325dc1c6be1f5ce18680b8" title="Starts the song from the first note of every track." alt="" coords="149,104,226,131"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="100,115,135,116,131,119,102,120"/>
+<area shape="rect" id="Node000004" href="$demo_8cpp.html#aa13b5bce51018812dd49a670588dac07" title="Ends every track; the notes that are sounding fade with the release time." alt="" coords="149,179,226,205"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="79,128,151,169,146,172,78,134"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="163,29,160,21,162,11,172,5,187,3,204,5,214,14,208,14,202,10,187,8,174,10,167,14,165,20,169,29"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="163,103,160,95,162,86,172,80,187,77,204,80,214,89,208,89,202,85,187,83,174,85,167,89,165,95,169,104"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="164,177,160,170,162,161,172,154,187,152,204,155,214,164,208,163,202,160,187,157,174,159,167,164,165,170,168,179"/>
+</map>

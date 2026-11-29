@@ -1,0 +1,7 @@
+<map id="display.h" name="display.h">
+<area shape="rect" id="Node000001" title="SSD1306 OLED: splash, header, octave line and notes line." alt="" coords="83,5,156,32"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html" title="Capacitive keyboard with three sawtooth voices, tilt vibrato and an OLED display." alt="" coords="5,80,114,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,43,72,82,68,78,97,45"/>
+<area shape="rect" id="Node000003" href="$display_8cpp.html" title="OLED layout, splash screen and incremental text updates." alt="" coords="138,80,224,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,42,173,80,168,79,139,46"/>
+</map>

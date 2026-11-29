@@ -1,0 +1,5 @@
+<map id="Track" name="Track">
+<area shape="rect" id="Node000001" title="One track: its notes and how many there are." alt="" coords="18,104,72,131"/>
+<area shape="rect" id="Node000002" href="$struct_song_note.html" title="One note of a track." alt="" coords="5,5,85,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="47,47,48,104,42,103,43,49"/>
+</map>

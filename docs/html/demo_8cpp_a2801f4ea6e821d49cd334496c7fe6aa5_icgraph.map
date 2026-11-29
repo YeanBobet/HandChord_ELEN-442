@@ -1,0 +1,7 @@
+<map id="demoActive" name="demoActive">
+<area shape="rect" id="Node000001" title="Tells whether the demo is playing or its last notes are still fading." alt="" coords="156,29,246,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="224,14,217,10,201,8,186,10,178,14,176,20,180,30,175,28,171,21,174,11,184,5,201,3,218,5,229,15"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,29,108,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="137,43,108,45,108,40,143,42"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="79,14,72,10,56,8,42,10,34,14,32,20,36,29,31,29,27,21,30,11,40,5,57,3,74,5,85,14"/>
+</map>

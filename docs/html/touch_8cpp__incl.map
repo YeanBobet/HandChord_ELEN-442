@@ -1,0 +1,11 @@
+<map id="touch.cpp" name="touch.cpp">
+<area shape="rect" id="Node000001" title="MPR121 setup and touch reading using the Adafruit library." alt="" coords="90,5,168,32"/>
+<area shape="rect" id="Node000002" href="$touch_8h.html" title="MPR121 keyboard layout and touch interface." alt="" coords="11,80,76,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,35,71,72,68,68,115,30"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="99,80,158,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="130,30,131,65,126,64,128,35"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="182,80,318,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="150,30,218,71,213,72,150,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,155,82,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="45,105,46,139,41,139,42,109"/>
+</map>

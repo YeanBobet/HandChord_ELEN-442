@@ -1,0 +1,15 @@
+<map id="demo.cpp" name="demo.cpp">
+<area shape="rect" id="Node000001" title="Demo song sequencer with its own three sawtooth voices." alt="" coords="259,5,337,32"/>
+<area shape="rect" id="Node000002" href="$demo_8h.html" title="Demo song: Pachelbel&#39;s Canon in C major on three voices, started and stopped with a push button." alt="" coords="11,80,76,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="258,34,92,81,90,76,259,29"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="100,80,243,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="278,31,208,74,205,70,274,34"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="267,80,329,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="300,30,300,66,296,63,297,35"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="353,80,504,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="321,30,395,72,390,72,320,35"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="529,80,590,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="338,28,516,78,511,80,337,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,155,82,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="45,105,46,139,41,139,42,109"/>
+</map>

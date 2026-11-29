@@ -1,0 +1,16 @@
+<map id="stopSong" name="stopSong">
+<area shape="rect" id="Node000001" title="Ends every track; the notes that are sounding fade with the release time." alt="" coords="299,67,375,93"/>
+<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="358,51,352,48,337,45,324,47,317,52,315,58,318,67,313,65,309,58,312,49,322,42,337,40,354,43,363,52"/>
+<area shape="rect" id="Node000002" href="$demo_8cpp.html#afcd490f7140085e4b0500ba63160ade4" title="Configures the button pin, the tempo and the envelope." alt="" coords="168,29,239,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="281,65,239,55,239,50,287,65"/>
+<area shape="rect" id="Node000004" href="$demo_8cpp.html#aa2ba6f6a5fe3f28a8e6a984554b681f1" title="Reads the button and advances the song by one control tick." alt="" coords="156,104,251,131"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="287,94,252,107,251,101,281,95"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="224,14,218,10,203,8,190,10,183,14,181,20,185,30,179,28,176,21,178,11,188,5,203,3,220,5,230,14"/>
+<area shape="rect" id="Node000003" href="$_hand_chord_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Initializes the display, touch sensor, tilt sensor and audio." alt="" coords="30,29,83,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="150,44,84,45,83,40,154,41"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="80,15,72,10,56,8,42,10,34,14,32,20,36,28,31,29,26,21,29,11,40,5,57,3,74,5,85,13"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="224,88,218,85,203,83,190,85,183,89,181,95,184,105,180,102,176,95,178,86,188,80,203,77,220,80,230,89"/>
+<area shape="rect" id="Node000005" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,104,108,131"/>
+<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="137,118,108,120,108,115,143,117"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="80,89,72,85,56,83,42,85,34,89,32,95,36,104,31,104,26,95,29,86,40,80,57,77,74,80,85,89"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="displayError" name="displayError">
+<area shape="rect" id="Node000001" title="Writes an error message immediately on the bottom row." alt="" coords="107,29,197,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="170,14,165,10,152,8,140,10,134,14,132,20,135,30,130,28,127,20,129,11,138,5,152,3,167,5,176,15"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Initializes the display, touch sensor, tilt sensor and audio." alt="" coords="5,29,59,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="89,43,59,45,59,40,94,42"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="51,14,45,10,32,8,20,10,14,14,12,20,16,28,10,29,7,20,9,11,18,5,32,3,47,5,56,14"/>
+</map>

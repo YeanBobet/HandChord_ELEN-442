@@ -1,0 +1,7 @@
+<map id="updateAudio" name="updateAudio">
+<area shape="rect" id="Node000001" title="Mixes the assigned voices using their envelope gains." alt="" coords="5,29,99,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="28,29,24,21,27,11,36,5,52,3,69,5,79,14,73,14,67,10,52,8,38,10,31,14,29,20,33,29"/>
+<area shape="rect" id="Node000002" href="$demo_8cpp.html#aac4b1ddb347ab9cffaa9ce22fdbc84c8" title="Mixes the three demo voices for the next audio sample." alt="" coords="147,29,228,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,40,134,42,128,43,99,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="163,28,159,21,162,11,172,5,187,3,204,5,214,15,209,14,202,10,187,8,174,10,166,14,165,20,168,30"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="demo.h" name="demo.h">
+<area shape="rect" id="Node000001" title="Demo song: Pachelbel&#39;s Canon in C major on three voices, started and stopped with a push button." alt="" coords="86,5,150,32"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html" title="Capacitive keyboard with three sawtooth voices, tilt vibrato and an OLED display." alt="" coords="5,80,114,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,44,71,81,68,78,96,45"/>
+<area shape="rect" id="Node000003" href="$demo_8cpp.html" title="Demo song sequencer with its own three sawtooth voices." alt="" coords="138,80,216,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,42,169,80,164,79,137,47"/>
+</map>

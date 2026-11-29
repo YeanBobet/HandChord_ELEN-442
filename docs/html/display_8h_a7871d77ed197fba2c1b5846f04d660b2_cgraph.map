@@ -1,0 +1,7 @@
+<map id="displaySetNotes" name="displaySetNotes">
+<area shape="rect" id="Node000001" title="Prepares the notes text for displayUpdate()." alt="" coords="5,29,123,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="39,29,35,21,38,11,48,5,64,3,81,5,91,14,86,14,79,10,64,8,50,10,43,14,41,20,45,29"/>
+<area shape="rect" id="Node000002" href="$display_8cpp.html#a41875ca7c9e183fd686e6f10b3795dc3" title="Copies text into a pending line and pads it with spaces." alt="" coords="171,29,234,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="123,40,158,42,152,43,123,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="178,28,174,21,177,11,187,5,202,3,219,5,229,15,224,14,217,10,202,8,188,10,181,14,179,20,183,30"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="demo.h" name="demo.h">
+<area shape="rect" id="Node000001" title="Demo song: Pachelbel&#39;s Canon in C major on three voices, started and stopped with a push button." alt="" coords="11,5,76,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,82,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="45,30,46,65,41,64,42,35"/>
+</map>

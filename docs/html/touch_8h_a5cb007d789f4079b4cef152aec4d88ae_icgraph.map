@@ -1,0 +1,7 @@
+<map id="touchRead" name="touchRead">
+<area shape="rect" id="Node000001" title="Reads the active electrodes." alt="" coords="156,29,240,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="220,14,213,10,198,8,184,10,176,14,174,20,178,30,173,28,169,21,172,11,182,5,198,3,215,5,225,15"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,29,108,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="137,43,108,45,108,40,143,42"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="79,14,72,10,56,8,42,10,35,14,33,20,37,29,31,29,27,21,30,11,40,5,57,3,74,5,84,14"/>
+</map>

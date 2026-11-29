@@ -1,0 +1,24 @@
+<map id="HandChord.ino" name="HandChord.ino">
+<area shape="rect" id="Node000001" title="Capacitive keyboard with three sawtooth voices, tilt vibrato and an OLED display." alt="" coords="441,5,549,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,73,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="438,27,286,49,88,82,87,77,286,44,443,25"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="97,80,160,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="438,29,323,52,175,82,174,77,322,46,443,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="183,80,335,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="451,33,316,78,314,72,456,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="359,80,503,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="486,31,454,70,451,66,482,34"/>
+<area shape="rect" id="Node000006" href="$touch_8h.html" title="MPR121 keyboard layout and touch interface." alt="" coords="527,80,591,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="507,30,540,69,535,68,505,35"/>
+<area shape="rect" id="Node000008" href="$display_8h.html" title="SSD1306 OLED: splash, header, octave line and notes line." alt="" coords="615,80,687,107"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="523,30,613,73,607,73,522,35"/>
+<area shape="rect" id="Node000009" href="$motion_8h.html" title="MPU&#45;6050 accelerometer (GY&#45;521): tilt of the instrument." alt="" coords="711,80,783,107"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="539,30,699,77,694,78,539,35"/>
+<area shape="rect" id="Node000010" href="$demo_8h.html" title="Demo song: Pachelbel&#39;s Canon in C major on three voices, started and stopped with a push button." alt="" coords="807,80,871,107"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="550,27,794,79,789,80,549,32"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="661,155,737,181"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="584,105,663,147,658,147,583,110"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="661,105,685,143,680,141,658,110"/>
+<area shape="poly" id="edge10_Node000009_Node000007" title=" " alt="" coords="741,106,717,144,714,139,736,108"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="817,107,738,150,736,144,812,108"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="demoUpdate" name="demoUpdate">
+<area shape="rect" id="Node000001" title="Reads the button and advances the song by one control tick." alt="" coords="156,29,251,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="227,14,219,10,203,8,188,10,180,14,179,20,182,30,178,28,173,21,176,11,187,5,203,3,221,5,232,15"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,29,108,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="137,43,108,45,108,40,143,42"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="80,14,72,10,56,8,42,10,34,14,32,20,36,29,31,29,26,21,29,11,40,5,57,3,74,5,85,14"/>
+</map>

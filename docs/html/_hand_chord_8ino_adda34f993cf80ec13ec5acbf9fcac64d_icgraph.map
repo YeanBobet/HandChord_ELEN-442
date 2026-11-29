@@ -1,0 +1,7 @@
+<map id="heldVoice" name="heldVoice">
+<area shape="rect" id="Node000001" title="Finds the held voice assigned to a key." alt="" coords="156,29,233,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="216,14,209,10,194,8,180,10,173,14,171,20,175,30,170,28,166,21,169,11,179,5,194,3,211,5,221,15"/>
+<area shape="rect" id="Node000002" href="$_hand_chord_8ino.html#a59d187b915b2e366c88489e52801951a" title="Updates touch input, tilt, octave, voices, envelopes and display." alt="" coords="5,29,108,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="138,43,108,45,108,40,143,42"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="78,14,71,10,56,8,43,10,35,14,33,20,37,29,32,29,28,21,31,11,41,5,57,3,73,5,84,14"/>
+</map>
