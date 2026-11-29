@@ -89,7 +89,7 @@ If the MPU-6050 fails, the keyboard continues without vibrato.
 ## Diagrams
 
 The circuit diagram is available as a PDF:
-[HandChord circuit diagram](docs/diagrams/HandChord_CircuitDiagram(2).pdf).
+[HandChord circuit diagram]([docs/diagrams/HandChord_CircuitDiagram(2).pdf](https://github.com/YeanBobet/HandChord_ELEN-442/blob/main/docs/diagrams/HandChord_CircuitDiagram%20(2).pdf)).
 
 ### Module structure (UML)
 
